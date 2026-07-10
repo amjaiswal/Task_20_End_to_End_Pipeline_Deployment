@@ -1,0 +1,5 @@
+MODEL LATENCY REPORT
+========================================
+Prediction: 0
+Confidence: 1.0
+Latency: 0.010734796524047852 seconds

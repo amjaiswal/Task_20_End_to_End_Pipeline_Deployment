@@ -1,0 +1,15 @@
+MODEL PERFORMANCE REPORT
+========================================
+Accuracy  : 0.956140350877193
+Precision : 0.958904109589041
+Recall    : 0.9722222222222222
+F1 Score  : 0.9655172413793104
+
+              precision    recall  f1-score   support
+
+           0       0.95      0.93      0.94        42
+           1       0.96      0.97      0.97        72
+
+    accuracy                           0.96       114
+   macro avg       0.96      0.95      0.95       114
+weighted avg       0.96      0.96      0.96       114

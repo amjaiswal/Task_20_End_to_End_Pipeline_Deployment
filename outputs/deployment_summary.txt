@@ -1,0 +1,45 @@
+
+TASK 20 - END TO END PIPELINE & DEPLOYMENT SUMMARY
+
+Status: Completed
+
+Implemented Features:
+
+1. Real Dataset Used
+- Breast Cancer Dataset CSV
+
+2. ML Pipeline
+- StandardScaler preprocessing
+- RandomForestClassifier model
+- Fixed random seed for reproducibility
+
+3. Model Serialization
+- Complete pipeline saved using Joblib/Pickle
+- models/model.pkl generated
+
+4. Flask Deployment
+Implemented Endpoints:
+
+/health
+- Checks service availability
+- Confirms model loading
+
+/predict
+- Accepts JSON input
+- Validates features
+- Returns prediction and confidence
+
+5. Error Handling
+- Missing input handled
+- Invalid feature size handled
+- Exceptions handled gracefully
+
+6. Live Verification
+- curl API testing completed
+- Real prediction response generated
+
+7. Latency Measurement
+- Prediction response time calculated
+
+
+Model Version: v1.0
